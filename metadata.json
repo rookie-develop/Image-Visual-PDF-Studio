@@ -1,0 +1,6 @@
+{
+  "name": "Image to PDF Visual Editor",
+  "description": "A precision visual editor to place, resize, align, and position images on PDF pages with real-time preview and high-fidelity PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
